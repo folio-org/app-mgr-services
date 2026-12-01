@@ -1,10 +1,14 @@
 {
-  "id" : "app-mgr-services-1.0.0-SNAPSHOT.100200000000036",
+  "id" : "app-mgr-services-1.0.0-SNAPSHOT.100200000000037",
   "name" : "app-mgr-services",
-  "version" : "1.0.0-SNAPSHOT.100200000000036",
+  "version" : "1.0.0-SNAPSHOT.100200000000037",
   "description" : "Application descriptor for the FOLIO manager services",
   "scope" : "platform",
   "modules" : [ {
+    "id" : "mgr-tenant-entitlements-4.1.0-SNAPSHOT.2705",
+    "name" : "mgr-tenant-entitlements",
+    "version" : "4.1.0-SNAPSHOT.2705"
+  }, {
     "id" : "mgr-applications-4.1.0-SNAPSHOT.2506",
     "name" : "mgr-applications",
     "version" : "4.1.0-SNAPSHOT.2506"
@@ -12,10 +16,6 @@
     "id" : "mgr-tenants-4.1.0-SNAPSHOT.2286",
     "name" : "mgr-tenants",
     "version" : "4.1.0-SNAPSHOT.2286"
-  }, {
-    "id" : "mgr-tenant-entitlements-4.1.0-SNAPSHOT.2698",
-    "name" : "mgr-tenant-entitlements",
-    "version" : "4.1.0-SNAPSHOT.2698"
   } ],
   "uiModules" : [ ],
   "dependencies" : [ ],
@@ -376,7 +376,7 @@
       "visible" : true
     } ]
   }, {
-    "id" : "mgr-tenant-entitlements-4.1.0-SNAPSHOT.2698",
+    "id" : "mgr-tenant-entitlements-4.1.0-SNAPSHOT.2705",
     "name" : "Manager Tenant Entitlements",
     "requires" : [ ],
     "provides" : [ {
