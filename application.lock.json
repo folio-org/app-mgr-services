@@ -1,13 +1,13 @@
 {
-  "id" : "app-mgr-services-1.0.0-SNAPSHOT.100200000000039",
+  "id" : "app-mgr-services-1.0.0-SNAPSHOT.100200000000047",
   "name" : "app-mgr-services",
-  "version" : "1.0.0-SNAPSHOT.100200000000039",
+  "version" : "1.0.0-SNAPSHOT.100200000000047",
   "description" : "Application descriptor for the FOLIO manager services",
   "scope" : "platform",
   "modules" : [ {
-    "id" : "mgr-applications-4.1.0-SNAPSHOT.2514",
+    "id" : "mgr-applications-4.1.0-SNAPSHOT.2521",
     "name" : "mgr-applications",
-    "version" : "4.1.0-SNAPSHOT.2514"
+    "version" : "4.1.0-SNAPSHOT.2521"
   }, {
     "id" : "mgr-tenants-4.1.0-SNAPSHOT.2297",
     "name" : "mgr-tenants",
@@ -20,7 +20,7 @@
   "uiModules" : [ ],
   "dependencies" : [ ],
   "moduleDescriptors" : [ {
-    "id" : "mgr-applications-4.1.0-SNAPSHOT.2514",
+    "id" : "mgr-applications-4.1.0-SNAPSHOT.2521",
     "name" : "Manager Applications",
     "requires" : [ ],
     "provides" : [ {
