@@ -1,13 +1,13 @@
 {
-  "id" : "app-mgr-services-1.0.0-SNAPSHOT.100200000000050",
+  "id" : "app-mgr-services-1.0.0-SNAPSHOT.100200000000053",
   "name" : "app-mgr-services",
-  "version" : "1.0.0-SNAPSHOT.100200000000050",
+  "version" : "1.0.0-SNAPSHOT.100200000000053",
   "description" : "Application descriptor for the FOLIO manager services",
   "scope" : "platform",
   "modules" : [ {
-    "id" : "mgr-tenant-entitlements-4.1.0-SNAPSHOT.2802",
+    "id" : "mgr-tenant-entitlements-4.1.0-SNAPSHOT.2805",
     "name" : "mgr-tenant-entitlements",
-    "version" : "4.1.0-SNAPSHOT.2802"
+    "version" : "4.1.0-SNAPSHOT.2805"
   }, {
     "id" : "mgr-applications-4.1.0-SNAPSHOT.2521",
     "name" : "mgr-applications",
@@ -376,7 +376,7 @@
       "visible" : true
     } ]
   }, {
-    "id" : "mgr-tenant-entitlements-4.1.0-SNAPSHOT.2802",
+    "id" : "mgr-tenant-entitlements-4.1.0-SNAPSHOT.2805",
     "name" : "Manager Tenant Entitlements",
     "requires" : [ ],
     "provides" : [ {
@@ -417,6 +417,12 @@
         "type" : "internal",
         "permissionsRequired" : [ "mgr-tenant-entitlements.entitlements.platform.item.put" ],
         "modulePermissions" : [ "mgr-applications.applications.collection.get", "mgr-applications.applications.item.validate" ]
+      }, {
+        "methods" : [ "DELETE" ],
+        "pathPattern" : "/entitlements/platform",
+        "type" : "internal",
+        "permissionsRequired" : [ "mgr-tenant-entitlements.entitlements.platform.item.delete" ],
+        "modulePermissions" : [ "mgr-applications.applications.collection.get" ]
       }, {
         "methods" : [ "PUT" ],
         "pathPattern" : "/entitlements/state",
@@ -526,6 +532,10 @@
       "displayName" : "Manager Tenant Entitlements - upgrade platform applications",
       "description" : "Upgrades entitled versions of platform-scoped applications deployment-wide"
     }, {
+      "permissionName" : "mgr-tenant-entitlements.entitlements.platform.item.delete",
+      "displayName" : "Manager Tenant Entitlements - revoke platform applications",
+      "description" : "Revoke entitled versions of platform-scoped applications deployment-wide"
+    }, {
       "permissionName" : "mgr-tenant-entitlements.entitlements.state.item.put",
       "displayName" : "Manager Tenant Entitlements - desired state of application",
       "description" : "Set the desired state of applications for tenant"
@@ -565,7 +575,7 @@
       "permissionName" : "mgr-tenant-entitlements.entitlements.all",
       "displayName" : "Manager Tenant Entitlements - Manage tenant entitlements",
       "description" : "Manage tenant entitlements",
-      "subPermissions" : [ "mgr-tenant-entitlements.entitlements.item.post", "mgr-tenant-entitlements.entitlements.item.put", "mgr-tenant-entitlements.entitlements.item.delete", "mgr-tenant-entitlements.entitlements.state.item.put", "mgr-tenant-entitlements.entitlements.platform.item.post", "mgr-tenant-entitlements.entitlements.platform.item.put", "mgr-tenant-entitlements.entitlements.collection.get" ],
+      "subPermissions" : [ "mgr-tenant-entitlements.entitlements.item.post", "mgr-tenant-entitlements.entitlements.item.put", "mgr-tenant-entitlements.entitlements.item.delete", "mgr-tenant-entitlements.entitlements.state.item.put", "mgr-tenant-entitlements.entitlements.platform.item.post", "mgr-tenant-entitlements.entitlements.platform.item.put", "mgr-tenant-entitlements.entitlements.platform.item.delete", "mgr-tenant-entitlements.entitlements.collection.get" ],
       "visible" : true
     }, {
       "permissionName" : "mgr-tenant-entitlements.flows.all",
